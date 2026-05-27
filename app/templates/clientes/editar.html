@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Editar Cliente</h2>
+<form method="POST">
+    <input type="text" name="nombre" value="{{ cliente.nombre }}" class="form-control mb-3">
+    <input type="text" name="telefono" value="{{ cliente.telefono }}" class="form-control mb-3">
+    <button class="btn btn-warning">
+        Actualizar
+    </button>
+</form>
+{% endblock %}
